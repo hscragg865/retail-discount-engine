@@ -1,5 +1,4 @@
-// Retail Discount Engine: Dynamic Pricing Rules and Inventory Cycling
-
+// Uses switch, if else logic, loops, and object iteration
 let products = [
   {
     name: "Laptop",
